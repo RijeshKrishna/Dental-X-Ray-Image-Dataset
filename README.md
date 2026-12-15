@@ -33,7 +33,7 @@ Contains 400 dental X-ray images categorized as abnormal.
 ## Dataset Format
 
 - File format: ZIP archives
-- Image count: 800
+- Total images: 800
 - Number of classes: 2
 - Class distribution: Balanced (400 images per class)
 
@@ -49,36 +49,30 @@ This dataset is intended for educational and research purposes, including:
 - Computer vision experiments
 - Model training and evaluation
 
-## Suggested Directory Structure After Extraction
+## Repository Access Policy
 
-```text
-dataset/
-│
-├── Normal/
-│   ├── image_001.jpg
-│   ├── image_002.jpg
-│   └── ...
-│
-└── Abnormal/
-    ├── image_001.jpg
-    ├── image_002.jpg
-    └── ...
-```
+**This is a private repository.**
 
-## Important Notes
+- Public access is not provided.
+- Repository access is restricted to authorized individuals.
+- We do not provide access by default.
+- Individuals interested in using this dataset for academic or research purposes may contact the repository owner with their research requirements.
+- Access may be granted upon review of the request and approval by the repository owner.
+- Access is not guaranteed and is subject to approval.
 
-- The dataset contains two classes with equal image counts.
-- The labels represent the provided dataset categories and should not be interpreted as clinical diagnoses.
-- Verify that images are de-identified and that you have permission to share them before redistribution.
-- This repository is private. Access is restricted to authorized collaborators.
+Please do not redistribute, publish, or share the dataset with third parties without explicit permission.
 
-## License and Usage
+## Data and Usage Disclaimer
 
-No redistribution or commercial-use permission is implied by this repository. Use and sharing are subject to the original dataset's license and applicable permissions.
+- The categories represent the labels provided with the dataset and should not be interpreted as independent clinical diagnoses.
+- Users must respect applicable privacy, data-protection requirements, and the original dataset's licensing conditions.
+- Access to this repository does not automatically grant redistribution or commercial-use rights.
 
 ---
 
 **Project:** Dental X-Ray AI  
 **Dataset Version:** 1.0  
 **Total Images:** 800  
-**Classes:** Normal and Abnormal
+**Classes:** Normal and Abnormal  
+**Repository Status:** Private  
+**Access:** Research requests only, subject to approval.
